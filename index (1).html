@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<!-- Project: Personal Portfolio | Page: Home | Web Dev I Lab Assignment 2 -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio - Yash Kataria</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+    <header class="site-header">
+        <h1>My Portfolio</h1>
+        <nav aria-label="Main navigation">
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="about" class="about-section">
+            <h2>About Me</h2>
+            <div class="profile-image">
+                <svg viewBox="0 0 300 300" role="img" aria-label="Faceless cartoon profile illustration of a person wearing a blue suit and red tie" xmlns="http://www.w3.org/2000/svg">
+    <circle cx="150" cy="150" r="145" fill="#c8ddfb"/>
+    <path d="M27 286c10-67 51-103 123-103s113 36 123 103v9H27z" fill="#315f7d"/>
+    <path d="M105 188l45 58 45-58 25 107H80z" fill="#f8f8f8"/>
+    <path d="M136 215l14-11 14 11-8 17 8 63h-28l8-63z" fill="#d64e61"/>
+    <path d="M105 105c0-47 18-73 45-73 34 0 48 25 48 73v53c0 40-20 67-48 67s-45-27-45-67z" fill="#f5bba7"/>
+    <path d="M99 113c-5-58 14-91 54-91 39 0 57 26 52 88-12-1-19-10-22-25-22 17-49 23-83 21z" fill="#173d54"/>
+    <path d="M101 115c-11-12-10-31 1-41l5 49zM199 115c11-12 10-31-1-41l-5 49z" fill="#173d54"/>
+    <path d="M104 191l-38 18c-22 11-34 35-39 77h70l28-63z" fill="#244d6d"/>
+    <path d="M196 191l38 18c22 11 34 35 39 77h-70l-28-63z" fill="#244d6d"/>
+    <path d="M125 190l25 56 25-56-13-12h-24z" fill="#ffffff"/>
+</svg>
+            </div>
+            <p>Hello! My name is Yash. I am learning web development and this is my first portfolio website.</p>
+        </section>
+
+        <hr>
+
+        <section id="skills" class="skills-section">
+            <h2>My Skills</h2>
+            <table class="skills-table">
+                <thead>
+                    <tr><th>Skill</th><th>Level</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>HTML</td><td>Beginner</td></tr>
+                    <tr><td>CSS</td><td>Beginner</td></tr>
+                    <tr><td>JavaScript</td><td>Learning</td></tr>
+                </tbody>
+            </table>
+        </section>
+
+        <hr>
+
+        <section id="projects" class="projects-section">
+            <h2>My Projects</h2>
+            <article class="project-card">
+                <h3>Project 1</h3>
+                <p>A simple HTML &amp; CSS webpage.</p>
+            </article>
+            <article class="project-card">
+                <h3>Project 2</h3>
+                <p>Another beginner mini project.</p>
+            </article>
+        </section>
+
+        <hr>
+
+        <section id="contact" class="contact-section">
+            <h2>Contact Me</h2>
+            <form action="#" method="get">
+                <table class="contact-table">
+                    <tbody>
+                        <tr>
+                            <td><label for="name">Name</label></td>
+                            <td><input type="text" id="name" name="name" placeholder="Enter your name" required></td>
+                        </tr>
+                        <tr>
+                            <td><label for="email">Email</label></td>
+                            <td><input type="email" id="email" name="email" placeholder="Enter your email" required></td>
+                        </tr>
+                        <tr>
+                            <td><label for="message">Message</label></td>
+                            <td><textarea id="message" name="message" placeholder="Write your message" required></textarea></td>
+                        </tr>
+                        <tr>
+                            <td colspan="2"><button type="submit">Send</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </form>
+        </section>
+    </main>
+
+    <a class="back-to-top" href="#top">↑ Back to Top</a>
+    <footer></footer>
+</body>
+</html>
